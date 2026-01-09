@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Dashboard</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+<div class="dashboard">
+    <h2>Welcome, {{ user }}</h2>
+
+    <p><b>Role:</b> {{ role }}</p>
+
+    {% if role == "admin" %}
+        <p>You have full access (Admin)</p>
+    {% else %}
+        <p>Limited access (User)</p>
+    {% endif %}
+
+    <a class="logout" href="/logout">Logout</a>
+</div>
+
+</body>
+</html>
